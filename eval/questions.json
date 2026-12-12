@@ -1,0 +1,18 @@
+[
+  {"question": "What is the difference between regression and classification?", "expected": "Regression predicts a continuous number"},
+  {"question": "Which part of the data should only be used once at the end?", "expected": "The test set is kept aside"},
+  {"question": "How can I tell if my model is overfitting?", "expected": "very high training accuracy"},
+  {"question": "Name some techniques to reduce overfitting", "expected": "dropout in neural networks"},
+  {"question": "How does k-fold cross-validation work?", "expected": "divided into k equal folds"},
+  {"question": "Why is accuracy misleading on imbalanced datasets?", "expected": "misleading on imbalanced data"},
+  {"question": "What does recall measure?", "expected": "Recall is the share of actual positives"},
+  {"question": "What happens if the learning rate is too high?", "expected": "training can diverge"},
+  {"question": "What do pooling layers do in a CNN?", "expected": "Pooling layers reduce the spatial size"},
+  {"question": "When should I freeze layers during transfer learning?", "expected": "freeze the early layers"},
+  {"question": "Why is ResNet a popular backbone?", "expected": "residual connections"},
+  {"question": "Should augmentation be applied to the test set?", "expected": "never to the validation or test sets"},
+  {"question": "Why is YOLO fast?", "expected": "single pass"},
+  {"question": "What are skip connections used for in U-Net?", "expected": "skip connections that keep fine detail"},
+  {"question": "How does RAG reduce hallucinations?", "expected": "RAG reduces hallucinations"},
+  {"question": "What is k-means used for?", "expected": "clusters with k-means"}
+]
